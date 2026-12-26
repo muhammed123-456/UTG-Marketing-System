@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | UTG Marketplace</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="home" data-root="../">
+<header id="header"></header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>The student market for UTG</h1>
+      <p>Buy what you need from fellow students and sell what you no longer use. Chat and agree on WhatsApp.</p>
+      <form class="searchbar" action="products.html">
+        <label class="sr" for="q">Search products</label>
+        <input id="q" name="q" type="search" placeholder="Search books, phones, desks">
+        <button class="btn gold">Search</button>
+      </form>
+    </div>
+    <div id="featured" class="featured"></div>
+  </section>
+  <h2>Shop by category</h2>
+  <div id="categories" class="tiles"></div>
+  <div class="head"><h2>Newest listings</h2><a href="products.html">See all products</a></div>
+  <div id="latest" class="grid" aria-live="polite"></div>
+  <section class="band">
+    <div><h2>Have something to sell?</h2><p>Add photos and a price, and buyers message you directly.</p></div>
+    <a class="btn gold" id="sell" href="../auth/register.html?role=SELLER">Start selling</a>
+  </section>
+</main>
+<footer id="footer"></footer>
+<script src="../js/config.js"></script>
+<script src="../js/mock.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/buyer.js"></script>
+</body>
+</html>

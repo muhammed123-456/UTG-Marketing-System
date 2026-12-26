@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | UTG Marketplace</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="register" data-root="../">
+<header id="header"></header>
+<main class="wrap">
+  <form id="register" class="panel narrow">
+    <h1>Create account</h1>
+    <label>Full name <input name="fullName" autocomplete="name" required></label>
+    <label>Email <input name="email" type="email" autocomplete="email" required></label>
+    <label>WhatsApp number <input name="phone" type="tel" autocomplete="tel" placeholder="e.g. 7012345" required></label>
+    <label>Password (at least 8 characters) <input name="password" type="password" autocomplete="new-password" required minlength="8"></label>
+    <label>Confirm password <input name="confirmPassword" type="password" autocomplete="new-password" required minlength="8"></label>
+    <label>Account type <select name="role"><option value="BUYER">Buyer</option><option value="SELLER">Seller</option></select></label>
+    <p class="msg" role="alert"></p>
+    <button class="btn">Create account</button>
+    <p>Have an account? <a href="login.html">Log in</a></p>
+  </form>
+</main>
+<footer id="footer"></footer>
+<script src="../js/config.js"></script>
+<script src="../js/mock.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>

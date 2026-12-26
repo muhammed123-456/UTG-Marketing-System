@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | UTG Marketplace</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="products" data-root="../">
+<header id="header"></header>
+<main class="wrap">
+  <h1>Products</h1>
+  <form id="filters" class="filters">
+    <label>Search <input name="q" type="search"></label>
+    <label>Category <select name="category"><option value="">All categories</option></select></label>
+    <label>Lowest price (GMD) <input name="minPrice" type="number" min="0"></label>
+    <label>Highest price (GMD) <input name="maxPrice" type="number" min="0"></label>
+    <label>Availability <select name="status">
+      <option value="">Available</option>
+      <option value="RESERVED">Reserved</option>
+      <option value="SOLD">Sold</option>
+      <option value="ALL">All</option>
+    </select></label>
+    <label>Sort by <select name="sort">
+      <option value="newest">Newest first</option>
+      <option value="price_asc">Price: low to high</option>
+      <option value="price_desc">Price: high to low</option>
+    </select></label>
+    <button class="btn">Apply filters</button>
+    <a class="btn ghost" href="products.html">Clear filters</a>
+  </form>
+  <p id="count" class="muted"></p>
+  <div id="results" class="grid" aria-live="polite"></div>
+</main>
+<footer id="footer"></footer>
+<script src="../js/config.js"></script>
+<script src="../js/mock.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/buyer.js"></script>
+</body>
+</html>
